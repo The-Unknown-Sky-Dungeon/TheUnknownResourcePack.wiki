@@ -7,7 +7,7 @@
 </details>
 
 <details>
-  <summary>制作者手引き</summary>
+  <summary>製作手引き</summary>
 
 * [[作成手順]]
 </details>

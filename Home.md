@@ -1,1 +1,2 @@
-Welcome to the TheUnknownResourcePack wiki!
+ここにはリソースパックに関する開発者向けの情報を載せていきます。
+[Topページはこちら](Top)

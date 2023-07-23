@@ -3,4 +3,9 @@
 <details>
   <summary>注意事項等</summary>
 
-* [[⚠カスタムモデルデータ ID規則]]
+* [[⚠カスタムモデルデータ ID規則]]]
+</details>
+
+<details>
+  <summary>制作者手引き</summary>
+</details>
